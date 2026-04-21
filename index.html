@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JRQ96MMCEF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-JRQ96MMCEF');
+
+    // Page view event
+    gtag('event', 'lp_view', {
+      page_title: document.title,
+      page_path: window.location.pathname,
+      device_type: getDeviceType()
+    });
+
+    // Helper: Detect device type
+    function getDeviceType() {
+      const ua = navigator.userAgent.toLowerCase();
+      if (/iphone/.test(ua)) return 'iPhone';
+      if (/android/.test(ua)) return 'Android';
+      if (/ipad|tablet/.test(ua)) return 'Tablet';
+      return 'PC';
+    }
+
+    // Event: Apply Button Click
+    document.addEventListener('DOMContentLoaded', function() {
+      const applyButton = document.querySelector('a[href*="square.link"]');
+      if (applyButton) {
+        applyButton.addEventListener('click', function(e) {
+          gtag('event', 'click_apply_button', {
+            button_label: applyButton.textContent.trim(),
+            device_type: getDeviceType(),
+            utm_source: new URLSearchParams(window.location.search).get('utm_source') || 'direct',
+            utm_medium: new URLSearchParams(window.location.search).get('utm_medium') || 'organic',
+            utm_campaign: new URLSearchParams(window.location.search).get('utm_campaign') || 'none'
+          });
+        });
+      }
+    });
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>【限定β版】稼働コンパス｜配達員向け稼働判断サポート</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / First View -->
+  <header class="fv-section">
+    <div class="container">
+      <p class="logo">稼働コンパス 限定β版</p>
+      <h1 class="fv-catch">
+        今日は続けるべきか、<br>
+        もう上がるべきか。
+      </h1>
+      <p class="fv-sub">
+        その迷いを軽くする、<br>
+        配達員向け稼働判断サポート。
+      </p>
+    </div>
+  </header>
+
+  <!-- Empathy Section -->
+  <section class="empathy-section">
+    <div class="container">
+      <div class="amateur-text" style="margin-bottom: 24px;">
+        <p>鳴らないけど、<br>もう少し待つか。</p>
+        <p>今日は退却して、<br>明日に備えるか。</p>
+        <p>最低報酬案件ばっかだけど、<br>今の時給って結局どうなんだろう。</p>
+      </div>
+      <p class="empathy-text">
+        <strong>そんなことを配達中ずっと考えてるの、地味に疲れませんか。</strong>
+      </p>
+      <p class="empathy-text">
+        このまま続けるか、エリアを変えるか、今日は切り上げるか。<br>
+        結局いつも気になる「今の時給感」を、運転しながら頭の片隅で回し続けるのが、地味にストレスでした。
+      </p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      <h2>稼働コンパスとは</h2>
+      <p class="highlight-text">
+        自分が欲しくて作った、<br>
+        自分用のメーターです。
+      </p>
+      <p>
+        すごい売上管理アプリではありません。<br>
+        ただ単純に、配達中の頭のメモリを少し空けるためのものです。
+      </p>
+      <p>
+        今の自分のペースを見える化して、<br>
+        <strong>「今日はもうこのへんで上がるか」</strong><br>
+        と考えるための、ちょっとした判断材料置き場として作りました。
+      </p>
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section">
+    <div class="container">
+      <h2>今できること</h2>
+      <ul class="feature-list">
+        <li>今の稼働状況を見る</li>
+        <li>時給感の判断材料にする</li>
+        <li>目標までの距離感を見る</li>
+        <li>続けるか、切り上げるかの参考にする</li>
+      </ul>
+      
+      <!-- Feature Image -->
+      <div class="feature-image-container">
+        <img src="dashboard.png" alt="機能解説画面" class="app-screenshot-small">
+        <span class="img-caption">目標までの距離感が見える</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Creator Section -->
+  <section class="future-section">
+    <div class="container">
+      <h2>今後、こんな形にしたいです</h2>
+      <p>
+        今は「その日の判断を少しラクにする」ことを優先していますが、将来的には、日々の稼働履歴が少しずつたまっていって、「自分はどの時間帯が強いのか」「どのくらいの時給なら切り上げる判断をしているのか」みたいなことも、あとから見返しやすくしたいと思っています。
+      </p>
+      <p>
+        その場の判断だけでじゃなく、自分の稼働の傾向が少しずつ見えてくるようなものにできたらと考えています。
+      </p>
+    </div>
+  </section>
+
+  <section class="creator-section">
+    <div class="container">
+      <h2>作っている人について</h2>
+      <div class="creator-profile">
+        <img src="creator.png" alt="作成者：稼働コンパス" class="profile-pic">
+        <div class="creator-text">
+          <p>
+            実際に配達しながら、一人でこの「稼働コンパス」を作っています。<br>
+            自分も現場で「このまま続けるか」「今日はもう上がるか」を毎回考えるので、その負担を少しでも軽くしたくて作り始めました。<br>
+            まだ一人で作っているβ版ですが、同じ配達員の方に触ってもらえたら嬉しいです。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Target & Notes Section -->
+  <section class="notes-section">
+    <div class="container">
+      
+      <div class="safety-warning">
+        <h3>⚠️ 安全への配慮</h3>
+        <p>走行中の操作は絶対に避け、必ず安全な場所に停車してから確認・操作を行ってください。安全が第一です。</p>
+      </div>
+
+      <h2>対象と環境</h2>
+      <div class="env-list-flex" style="justify-content: center;">
+        <div class="env-item" style="max-width: 400px; border: 2px solid #3498db;">
+          <strong style="color: #3498db;">フードデリバリー配達員向け</strong><br>
+          （Uber Eats / Rocket Now / 出前館 / Wolt / menu）<br><br>
+          <strong>iPhone専用</strong><br>
+          Safari / Chrome
+        </div>
+      </div>
+      <p class="mini-note" style="margin-top: 10px; color: #e74c3c; font-weight: bold;">
+        ※現在のβ版では、スクショ取込機能は Rocket Now のみ先行対応しています。<br>
+        ※Androidには対応しておりません。
+      </p>
+
+      <h2>データの保存について</h2>
+      <ul class="note-list">
+        <li>データはこのブラウザ内に保存されます</li>
+        <li>別のブラウザでは引き継がれません</li>
+        <li>ブラウザの保存データを削除すると消える可能性があります</li>
+        <li class="danger-text">現在は限定β版のため、不具合が起こる可能性があります</li>
+      </ul>
+      <p class="mini-note">※保存はこのブラウザ内だけです</p>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="cta-section">
+    <div class="container">
+      <h2>先行β版 受付中</h2>
+      <p style="font-size: 0.95rem; line-height: 1.6; margin-bottom: 16px;">
+        現在のβ版は、決済後に本番URLから「テストモードで開始」でご利用いただく形式です。<br>
+        ログイン機能は今後のアップデートで追加予定です。
+      </p>
+      <p style="font-weight: bold; color: #2c3e50; font-size: 1.1rem;">
+        月額390円 / 先着10名の先行β版
+      </p>
+
+      <div style="font-size: 0.85rem; color: #666; background: #fff; padding: 12px; border-radius: 8px; margin: 16px 0; text-align: left; border: 1px solid #eee;">
+        <strong>【解約について】</strong><br>
+        解約はいつでも可能です。ご希望の際は、<a href="mailto:morimaonline@gmail.com" style="color: #3498db;">morimaonline@gmail.com</a> までご連絡ください。<br>
+        解約手数料はかかりません。<br>
+        当月中にご連絡いただいた場合、翌月以降のご利用停止となります。
+      </div>
+      
+      <div class="cta-box">
+        <p>申込後すぐ利用開始できます</p>
+        <a href="https://square.link/u/QfUKwffT" class="btn-primary" target="_blank" rel="noopener noreferrer">今すぐ申し込む</a>
+        <a href="https://twitter.com/intent/tweet?text=%E3%80%90%E9%99%90%E5%AE%9A%CE%B2%E7%89%88%E3%80%91%E7%A8%BC%E5%83%8D%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9%EF%BD%9C%E9%85%8D%E9%81%94%E5%93%A1%E5%90%91%E3%81%91%E7%A8%BC%E5%83%8D%E5%88%A4%E6%96%AD%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88%E3%80%82%E4%BB%8A%E6%97%A5%E3%81%AF%E7%B6%9A%E3%81%91%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%8B%E3%80%81%E3%82%82%E3%81%86%E4%B8%8A%E3%81%8C%E3%82%8B%E3%81%B9%E3%81%8D%E3%81%8B%E3%80%81%E3%81%BD%E3%81%A3%E3%81%A8%E7%A2%BA%E8%AA%8D%E3%81%A7%E3%81%8D%E3%82%8B%E3%83%A1%E3%83%BC%E3%82%BF%E3%83%BC%E3%80%82%20Rocket%20Now%20%E5%85%88%E8%A1%8C%E5%AF%BE%E5%BF%9C%E4%B8%AD%E3%80%82&url=http%3A%2F%2F49.212.212.200%2Fkadou-compass%2F&hashtags=%E7%A8%BC%E5%83%8D%E3%82%B3%E3%83%B3%E3%83%91%E3%82%B9,RocketNow,%E9%85%8D%E9%81%94%E5%93%A1" class="btn-x-share" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          このツールをXでシェアする
+        </a>
+        <p class="manual-link-text">
+          <a href="manual.html" class="link-secondary">→ 基本的な使い方はこちら</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+</body>
+</html>

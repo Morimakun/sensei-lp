@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JRQ96MMCEF"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-JRQ96MMCEF');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>使い方ガイド｜稼働コンパス（β版）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="manual-header">
+    <div class="container">
+      <h1 class="logo">稼働コンパス <span class="badge">使い方ガイド</span></h1>
+    </div>
+  </header>
+
+      <!-- Step 0: Web App Guide -->
+      <section class="manual-section pwa-guide">
+        <h2>0. おすすめ：Webアプリとして使う</h2>
+        <div class="intro-box">
+          <p>
+            「稼働コンパス」は、iPhoneの機能を使って<strong>Webアプリ化</strong>して使用することを強くおすすめします。
+          </p>
+          <ul class="mini-list">
+            <li><strong>画面が広く表示される</strong>: ブラウザの枠が消え、情報が見やすくなります。</li>
+            <li><strong>一瞬で起動</strong>: ホーム画面にアイコンが出るので、普通のアプリと同じ感覚で使えます。</li>
+          </ul>
+        </div>
+
+        <div class="pwa-steps">
+          <div class="pwa-step">
+            <p>STEP 1. Safariの「共有ボタン」をタップ</p>
+            <div class="step-desc">画面下部（または上部）にある、箱から矢印が出ているアイコンを押します。</div>
+            <img src="img/pwa_step1.png" alt="共有ボタンをタップ">
+          </div>
+
+          <div class="pwa-step">
+            <p>STEP 2. 「ホーム画面に追加」を選択</p>
+            <div class="step-desc">メニューを下に少しスクロールして、プラスボタンのアイコンを探します。</div>
+            <img src="img/pwa_step2.png" alt="ホーム画面に追加を選択">
+          </div>
+
+          <div class="pwa-step">
+            <p>STEP 3. 設定を確認して「追加」</p>
+            <div class="step-desc">「Webアプリとして開く」がオンになっていることを確認し、右上の「追加」を押します。</div>
+            <img src="img/pwa_step3.png" alt="追加をタップ">
+          </div>
+
+          <div class="pwa-step">
+            <p>STEP 4. 完了！アイコンから起動</p>
+            <div class="step-desc">ホーム画面に。次からはこのアイコンからすぐに稼働を始められます。</div>
+            <img src="img/pwa_step4.png" alt="アイコンから起動">
+          </div>
+        </div>
+      </section>
+
+      <section class="manual-section">
+        <h2>1. 画面の見方</h2>
+        <p>アプリを開くと表示されるメイン画面の見方です。ダークな背景に、必要な情報が整理されています。</p>
+
+        <!-- App UI Mockup -->
+        <div class="app-mockup">
+          <div class="mock-section-title">稼働情報</div>
+          <div class="mock-grid">
+            <div class="mock-card active">
+              <div class="mock-label">現在売上 \ タップで編集</div>
+              <div class="mock-value">¥3,860</div>
+              <div class="mock-sub">本日目標: ¥8,000</div>
+            </div>
+            <div class="mock-card">
+              <div class="mock-label">配達件数 \</div>
+              <div class="mock-7件</div>
+            </div>
+            <div class="mock-card">
+              <div class="mock-label">時給</div>
+              <div class="mock-value blue">¥2,227</div>
+            </div>
+            <div class="mock-card">
+              <div class="mock-label">稼働時間</div>
+              <div class="mock-value">1時間44分</div>
+            </div>
+          </div>
+          <div class="mock-btn-main">配達+1件</div>
+          
+          <div class="mock-section-title">目標</div>
+          <div class="mock-grid">
+            <div class="mock-card" style="grid-column: span 2;">
+              <div class="mock-label">目標まで</div>
+              <div class="mock-value">¥4,140</div>
+              <div class="mock-sub">目標: ¥8,000</div>
+            </div>
+          </div>
+          <div class="mock-card" style="border-color: #0ea5e9; margin-bottom: 16px;">
+            <div class="mock-label">次の一手</div>
+            <div class="mock-value blue" style="font-size: 1.1rem;">続行 ー ペース維持</div>
+          </div>
+
+          <div class="mock-btn-screenshot">📷 スクショ読込（最大5枚）</div>
+          <div class="mock-btn-blue">状況報告（UPDATE）</div>
+          
+          <div class="mock-message-box">
+            ※ 時給2,227円、目標比+727円。目標まで4,140円。このまま継続。
+          </div>
+        </div>
+
+        <div class="detail-box" style="margin-top: 24px;">
+          <h3>📊 主要な数値のチェック</h3>
+          <ul class="mini-list">
+            <li><strong>現在売上</strong>: 今日これまでの売上合計です。</li>
+            <li><strong>時給</strong>: 入力した数値から自動計算された「今の時給感」です。</li>
+            <li><strong>次の一手</strong>: 状況に合わせて、システムから判断のヒントが表示されます。</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="manual-section">
+        <h2>2. 基本操作ガイド</h2>
+        
+        <div class="step-card">
+          <h4>配達を完了したら</h4>
+          <p><strong>「配達+1件」</strong>ボタンを押してください。件数がカウントされ、時給が再計算されます。</p>
+        </div>
+
+        <div class="step-card">
+          <h4>売上を入力・追加する時</h4>
+          <p><strong>「現在売上」</strong>のカードを直接タップしてください。電卓が開くので、金額を入力して「売上に追加」を押します。</p>
+        </div>
+
+        <div class="step-card">
+          <h4>まとめて入力したい時</h4>
+          <p><strong>「スクショ読込」</strong>ボタンを使います。配達アプリの売上画面などのスクショを読み込むと、AIが解析して一括反映できます。</p>
+          <p class="mini-note">
+            ※現在のβ版では Rocket Now のみ先行対応です。
+          </p>
+        </div>
+
+        <div class="step-card">
+          <h4>時給を正確に出したい時</h4>
+          <p><strong>「時刻更新」</strong>ボタンを定期的に押してください。最新の時刻に基づいて、より正確な時給が算出されます。</p>
+        </div>
+      </section>
+
+      <section class="manual-section danger-box">
+        <h2>データの保存について</h2>
+        <p>データはこのブラウザ内にのみ保存されます。ブラウザのキャッシュを削除したり、別のスマホで開いたりすると、データは引き継がれませんのでご注意ください。</p>
+      </section>
+
+      <section class="manual-section text-center">
+        <h2>5. 利用環境（OS・ブラウザ）</h2>
+        <div class="env-card" style="max-width: 400px; margin: 0 auto;">
+          <h3 class="danger-text">iPhone専用</h3>
+          <p><strong>Safari</strong> または <strong>Chrome</strong></p>
+          <p class="mini-note">※Android端末には対応しておりません。</p>
+        </div>
+        <p style="margin-top: 20px;">
+          本アプリはフードデリバリー配達員向けWebアプリです。<br>
+          （Uber Eats / Rocket Now / 出前館 / Wolt / menu）
+        </p>
+        <p class="mini-note">
+          ※現在のβ版では、スクショ取込機能は Rocket Now のみ先行対応しています。
+        </p>
+      </section>
+
+      <section class="manual-section">
+        <h2>6. よくある質問（FAQ）</h2>
+        <div class="faq-list">
+          <div class="faq-item">
+            <p class="faq-q">Q: 時給がずれている気がします</p>
+            <p class="faq-a">A: 青色の「状況報告（UPDATE）」ボタンを押して、最新の経過時間で再計算させてみてください。内部的にはその時刻までの経過時間から時給が再度算出されます。</p>
+          </div>
+          <div class="faq-item">
+            <p class="faq-q">Q: ログアウトするとどうなりますか？</p>
+            <p class="faq-a">A: セッションは終了します。<br>
+            β版では、履歴や入力データはブラウザ上に保持される場合がありますが、環境によっては消える可能性があります。<br>
+            大切な記録は、1日の終わりに「履歴を確認」して残しておくことをおすすめします。<br>
+            正式版では、「業務終了」時にその日の稼働データを確実に保存できる仕組みを予定しています。</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="cta-box">
+        <a href="index.html" class="btn-secondary">LP（紹介ページ）に戻る</a>
+      </div>
+
+    </div>
+  </main>
+
+
+</body>
+</html>
